@@ -1,0 +1,62 @@
+/* ====== Página Inicial ====== */
+
+.inicio {
+    display: flex;
+    flex-direction: column;
+}
+
+.inicio h2 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    text-align: center;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* ====== Cards ====== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+
+    padding: 20px;
+
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,.10);
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* ====== Responsividade ====== */
+
+@media (max-width: 768px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+}
